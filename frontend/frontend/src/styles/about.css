@@ -1,0 +1,52 @@
+.about-page{
+    background:#f4f6f9;
+    min-height:100vh;
+    padding:60px 20px;
+}
+
+.about-hero{
+    text-align:center;
+    max-width:800px;
+    margin:0 auto 60px;
+}
+
+.about-hero h1{
+    font-size:52px;
+    margin-bottom:20px;
+}
+
+.about-hero p{
+    font-size:20px;
+    color:#666;
+}
+
+.about-section{
+    background:white;
+    max-width:1000px;
+    margin:0 auto 30px;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.about-section h2{
+    margin-bottom:15px;
+    color:#D4AF37;
+}
+
+.about-section p{
+    line-height:1.8;
+    color:#555;
+}
+
+@media(max-width:768px){
+
+    .about-hero h1{
+        font-size:38px;
+    }
+
+    .about-hero p{
+        font-size:18px;
+    }
+
+}

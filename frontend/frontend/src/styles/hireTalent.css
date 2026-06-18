@@ -1,0 +1,37 @@
+.hire-talent{
+    padding: 60px;
+    text-align: center;
+}
+
+.hire-form{
+    max-width: 700px;
+    margin: 30px auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.hire-form input,
+.hire-form select,
+.hire-form textarea{
+    padding: 12px;
+    font-size: 16px;
+}
+
+.hire-form button{
+    padding: 12px;
+    cursor: pointer;
+}
+
+
+.success-message{
+    background: #d4edda;
+    color: #155724;
+
+    padding: 12px;
+    border-radius: 8px;
+
+    margin-bottom: 20px;
+    text-align: center;
+}

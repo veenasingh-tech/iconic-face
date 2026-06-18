@@ -1,0 +1,34 @@
+.become-model{
+    padding: 60px;
+    text-align: center;
+}
+
+.model-form{
+    max-width: 600px;
+    margin: 30px auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.model-form input,
+.model-form select{
+    padding: 12px;
+}
+
+.model-form button{
+    padding: 12px;
+    cursor: pointer;
+}
+
+.success-message{
+    background: #d4edda;
+    color: #155724;
+
+    padding: 12px;
+    border-radius: 8px;
+
+    margin-bottom: 20px;
+    text-align: center;
+}
