@@ -40,7 +40,7 @@ const HireTalent = () => {
     try {
 
       const response = await fetch(
-        "http://127.0.0.1:8000/hire-talent",
+        "https://iconic-face.onrender.com/hire-talent",
         {
           method: "POST",
           headers: {

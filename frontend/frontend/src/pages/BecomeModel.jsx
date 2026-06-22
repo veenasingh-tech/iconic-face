@@ -42,7 +42,7 @@ const BecomeModel = () => {
     try {
 
       const response = await fetch(
-        "http://127.0.0.1:8000/apply-model",
+        "https://iconic-face.onrender.com/apply-model",
         {
           method: "POST",
           headers: {

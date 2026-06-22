@@ -26,7 +26,7 @@ const Admin = () => {
     if (!confirmDelete) return;
 
     await fetch(
-      `http://127.0.0.1:8000/application/${id}`,
+      `https://iconic-face.onrender.com/application/${id}`,
       {
         method: "DELETE",
       }
